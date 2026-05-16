@@ -1,0 +1,248 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f1f1f1;
+    color:#111;
+    padding:8px;
+}
+
+
+.hero{
+    height:600px;
+    background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0,0,0,0.3)),
+    url("https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 30px;
+}
+
+.logo{
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    align-items: center;
+    list-style:none;
+    gap:35px;
+    font-weight:bold;
+    letter-spacing: 0.5px;
+    
+}
+
+.nav-links li{
+    color:white;
+    font-size:14px;
+    cursor:pointer;
+}
+.nav-links .subscribe-btn{
+    width: 150px;
+      height:45px;
+      border:1px solid white;
+      background:transparent;
+      color:white;
+      font-size:14px;
+      font-weight:bold;
+      cursor:pointer;
+      letter-spacing:0.5px;
+}
+.subscribe-btn:hover{
+      background:white;
+      color:black;
+    
+    }      
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:100px;
+    letter-spacing:5px;
+}
+
+.hero-content p{
+    font-size:24px;
+    margin-top:10px;
+}
+
+.line{
+    width:60px;
+    height:3px;
+    background:white;
+    margin:20px auto 0;
+}
+
+
+.articles-section{
+    background:#e9e9e9;
+    padding:70px 40px;
+    text-align:center;
+    margin-top:15px;
+}
+
+.articles-section h2{
+    font-size:60px;
+}
+
+.small-line{
+    width:60px;
+    height:3px;
+    background:#111;
+    margin:15px auto 50px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    width:260px;
+    background:white;
+    box-shadow:0 10px 20px rgba(11, 11, 11, 0.2);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:40px 20px;
+}
+
+.card-line{
+    width:50px;
+    height:2px;
+    background:#111;
+    margin:0 auto 20px;
+}
+
+.card-content p{
+    font-size:16px;
+    line-height:28px;
+}
+
+.about-section{
+    display:flex;
+    margin-top:15px;
+    background:#f1f1f1;
+}
+
+.about-image{
+    width:50%;
+}
+
+.about-image img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+.about-content{
+    width:50%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:50px;
+    text-align:center;
+}
+
+.about-content h2{
+    font-size:55px;
+}
+
+.about-content p{
+    margin-top:20px;
+    font-size:18px;
+    line-height:34px;
+    max-width:500px;
+}
+
+.subscribe-section{
+    background:#e9e9e9;
+    padding:80px 20px;
+    text-align:center;
+    margin-top:15px;
+}
+
+.subscribe-section h2{
+    font-size:60px;
+}
+
+.subscribe-section p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+.subscribe-section input{
+    width:320px;
+    padding:14px;
+    margin-top:25px;
+    border:none;
+    background:white;
+    font-size:16px;
+}
+
+.subscribe-section button{
+    margin-top:15px;
+    padding:10px 35px;
+    border:1px solid #111;
+    background:transparent;
+    cursor:pointer;
+}
+.subscribe-section button:hover{
+      background:rgb(100, 94, 94);
+      color:black;
+    transition-duration: 0.3s;
+}
+footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 60px;
+}
+
+.social-icons{
+    font-weight: bold;
+    display:flex;
+    gap:18px;
+    font-size:20px;
+}
+
+.footer-links{
+    display:flex;
+    gap:25px;
+    font-weight: 600;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#111;
+    font-size:14px;
+}
